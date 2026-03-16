@@ -1,0 +1,176 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Nhẫn Bạc"
+    },
+    {
+      "id": 2,
+      "name": "Nhẫn Vàng"
+    }
+  ],
+  "products": [
+    {
+      "name": "minh khang",
+      "price": 99999999999999,
+      "sale": 50000000,
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=500&q=80",
+      "stock": 35,
+      "categoryId": 1,
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Nhẫn bạc khắc tên",
+      "price": 390000,
+      "sale": 5,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 1
+    },
+    {
+      "id": 4,
+      "name": "Nhẫn bạc đôi",
+      "price": 650000,
+      "sale": 20,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "name": "Nhẫn bạc phong cách Hàn",
+      "price": 480000,
+      "sale": 10,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 1
+    },
+    {
+      "id": 6,
+      "name": "Nhẫn bạc cao cấp",
+      "price": 820000,
+      "sale": 25,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 1
+    },
+    {
+      "id": 7,
+      "name": "Nhẫn vàng 10K",
+      "price": 2500000,
+      "sale": 5,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "id": 8,
+      "name": "Nhẫn vàng 14K đính đá",
+      "price": 4200000,
+      "sale": 10,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "id": 9,
+      "name": "Nhẫn vàng 18K trơn",
+      "price": 5200000,
+      "sale": 8,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1602526219049-57b3b1b2a20e?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "id": 10,
+      "name": "Nhẫn vàng phong thủy",
+      "price": 4800000,
+      "sale": 12,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1603561595843-8d7b17e8fa91?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "id": 11,
+      "name": "Nhẫn vàng cưới",
+      "price": 8500000,
+      "sale": 15,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1603561595843-8d7b17e8fa91?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "id": 12,
+      "name": "Nhẫn vàng cao cấp",
+      "price": 12000000,
+      "sale": 20,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80",
+      "categoryId": 2
+    },
+    {
+      "name": "Nhẫn KC 5000",
+      "price": 5900000000,
+      "sale": 590000000,
+      "image": "https://th.bing.com/th/id/OIP.ZqhSLvgKhxgoyT8bVtuHagHaHa?w=177&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "stock": 1,
+      "categoryId": 1,
+      "id": 13
+    },
+    {
+      "name": "Nhẫn KC mix Vàng",
+      "price": 2000000,
+      "sale": 1900000,
+      "image": "https://th.bing.com/th/id/OIP.2aIJ0k2enF-MkV7X84b18QHaD4?w=338&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "stock": 2,
+      "categoryId": 1,
+      "id": 14
+    },
+    {
+      "name": "Nhẫn tặng",
+      "price": 2000000,
+      "sale": 1900000,
+      "image": "https://th.bing.com/th/id/OIP.sBCD1qVaDAjlOTS5j9cLswHaHa?w=158&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "stock": 2,
+      "categoryId": 1,
+      "id": 15
+    },
+    {
+      "name": "nhẫn hột soàn to đùng",
+      "price": 12345,
+      "sale": 123,
+      "image": "https://th.bing.com/th/id/OIP.lwJ0MRExno_Za_znUzElBAHaHa?w=278&h=209&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "stock": 15,
+      "categoryId": 1,
+      "id": 16
+    }
+  ],
+  "users": [
+    {
+      "email": "123@gmail.com",
+      "password": "123",
+      "id": 1
+    },
+    {
+      "email": "admin@example.com",
+      "password": "123",
+      "id": 2
+    },
+    {
+      "email": "k@gmail.com",
+      "password": "456",
+      "id": 3
+    },
+    {
+      "email": "thayhien@gmail.com",
+      "password": "123",
+      "id": 4
+    },
+    {
+      "email": "kkk1@gmail.com",
+      "password": "123",
+      "id": 5
+    }
+  ]
+}

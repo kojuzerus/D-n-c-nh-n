@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Admin</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .stats { display:flex; gap:16px; margin:16px 0; flex-wrap:wrap }
+        .stat-card { background:#f7f7f7; padding:12px 16px; border-radius:8px; min-width:160px; box-shadow:0 1px 3px rgba(0,0,0,0.06) }
+        .stat-card .label { font-size:14px; color:#666 }
+        .stat-card .value { font-size:20px; font-weight:700; margin-top:6px }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="admin.html">Quản lý sản phẩm</a></li>
+            <li><a href="order.html">Quản lý đơn hàng</a></li>
+            <li><a href="user.html">Quản lý người dùng</a></li>
+        </ul>l
+    </nav>
+    <h1>Trang Quản Lý Admin</h1>
+    <div class="container">
+        <div class="stats" id="admin-stats">
+            <div class="stat-card">
+                <div class="label">Tổng sản phẩm</div>
+                <div class="value" id="total-products">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Tổng tồn kho</div>
+                <div class="value" id="total-inventory">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Danh mục</div>
+                <div class="value" id="total-categories">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Người dùng</div>
+                <div class="value" id="total-users">0</div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <button id="add-product-btn">➕ Thêm Sản Phẩm Mới</button>
+        <!-- Form thêm/sửa sản phẩm xài chung -->
+        <form id="product-form" style="display: none;">
+            <input type="hidden" id="product-id">
+            <div class="form-fields">
+                <div>
+                    <label for="product-name">Tên sản phẩm</label>
+                    <input type="text" id="product-name" placeholder="Nhập tên sản phẩm" required>
+                </div>
+                <div>
+                    <label for="product-image">Hình ảnh URL</label>
+                    <input type="text" id="product-image" placeholder="Nhập URL hình ảnh" required>
+                </div>
+                <div>
+                    <label for="product-price">Giá (đ)</label>
+                    <input type="number" id="product-price" placeholder="Nhập giá" min="0" required>
+                </div>
+                <div>
+                    <label for="product-discounted-price">Giá Khuyến Mãi (đ)</label>
+                    <input type="number" id="product-discounted-price" placeholder="Nhập giá KM" min="0" required>
+                </div>
+                <div>
+                    <label for="product-quantity">Số Lượng</label>
+                    <input type="number" id="product-quantity" placeholder="Nhập số lượng" min="0" required>
+                </div>
+                <div>
+                    <label for="product-categoryId">Mã Loại</label>
+                    <input type="number" id="product-categoryId" placeholder="Nhập mã loại" min="0" required>
+                </div>
+            </div>
+            
+            <!-- Buttons Section -->
+            <div class="form-buttons">
+                <button type="submit" id="save-product-btn">💾 Lưu Sản Phẩm</button>
+                <button type="button" id="cancel-btn">❌ Hủy</button>
+            </div>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Hình ảnh</th>
+                    <th>Giá</th>
+                    <th>Giá KM</th>
+                    <th>Số lượng</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="product-body">
+            
+            </tbody>
+                
+        </table>
+    </div>
+    <script type="module" src="./admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeeWork</title>
+
+    <!-- CSS (dùng relative path) -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+ 
+    
+    <!-- MAIN -->
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <h1>BeeWork — Trang sức tinh tế</h1>
+                <p>Chọn chiếc nhẫn hoàn hảo cho khoảnh khắc đáng nhớ. Chất lượng cao, thiết kế tinh xảo.</p>
+                <a class="btn btn-primary" href="products.html">Khám phá ngay</a>
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>Danh mục nổi bật</h2>
+            <div class="category-grid">
+                <a class="category-card" href="products.html?category=1">
+                    <img src="https://images.unsplash.com/photo-1542317854-7f3d0f7c9d2b?auto=format&fit=crop&w=600&q=60" alt="Nhẫn Bạc">
+                    <div class="category-name">Nhẫn Bạc</div>
+                </a>
+                <a class="category-card" href="products.html?category=2">
+                    <img src="https://images.unsplash.com/photo-1573638478091-7d28f0b9d8b2?auto=format&fit=crop&w=600&q=60" alt="Nhẫn Vàng">
+                    <div class="category-name">Nhẫn Vàng</div>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>sản phẩm danh mục 1</h2>
+            <div id="products-cate1" class="product-grid"></div>
+        </section>
+
+        <section>
+            <h2>sản phẩm danh mục 2</h2>
+            <div id="products-cate2" class="product-grid"></div>
+        </section>
+    </main>
+
+   
+
+    <!-- JS CUỐI BODY -->
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
